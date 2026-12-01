@@ -1,66 +1,66 @@
-- hwk:
-  pset: HW_1_161_2026_Final.pdf
-  name: Homework 1
-  due_date: 1/14/2026
-  solns: HW_1_161_2026_Solutions.pdf
+# - hwk:
+#   # pset: HW_1_161_2027_Final.pdf
+#   name: Homework 1
+#   due_date: 1/13/2027
+#   # solns: HW_1_161_2027_Solutions.pdf
 
-- hwk:
-  pset: HW_2_161_2026_Final.pdf
-  name: Homework 2
-  due_date: 1/21/2026
-  solns: HW_2_161_2026_Solutions.pdf
+# - hwk:
+#   # pset: HW_2_161_2027_Final.pdf
+#   name: Homework 2
+#   due_date: 1/20/2027
+#   # solns: HW_2_161_2027_Solutions.pdf
 
-- hwk:
-  pset: HW_3_161_2026_Final.pdf
-  name: Homework 3
-  due_date: 1/28/2026
-  solns: HW_3_161_2026_Solutions.pdf
+# - hwk:
+#   # pset: HW_3_161_2027_Final.pdf
+#   name: Homework 3
+#   due_date: 1/27/2027
+#   # solns: HW_3_161_2027_Solutions.pdf
 
-- hwk:
-  pset: HW__4_161_2026_Final.pdf
-  name: Homework 4
-  due_date: 2/11/2026
-#   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
+# - hwk:
+#   # pset: HW__4_161_2027_Final.pdf
+#   name: Homework 4
+#   due_date: 2/10/2027
+# #   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
 
-- hwk:
-  pset: HW__5_161_2026_Final.pdf
-  name: Homework 5
-  due_date: 2/18/2026
-  file: 
-    # - name: Stability and Nuclear Dynamics of the Bicoid Morphogen Gradient Gregor <i>et al.</i>, 2007
-    #   path: Stability and Nuclear Dynamics of the Bicoid Morphogen Gradient.pdf
-    - name: Liu <i>et al.</i>, 2013
-      path: Liu2013.pdf
-    - name: Drocoo <i>et al.</i>, 2012
-      path: Drocco2012.pdf
-    - name: Drocoo <i>et al.</i>, 2011
-      path: Drocco2011.pdf
-    - name: Abu-Arish <i>et al.</i>, 2010
-      path: Abu-Arish2010.pdf
-    - name: Gregor <i>et al.</i>, 2007
-      path: Gregor2007.pdf
-    - name: Driever & Nüsslein-Volhard, 1989
-      path: Driever1989.pdf
-    - name: Driever & Nüsslein-Volhard, 1988
-      path: driever1988a.pdf
+# - hwk:
+#   # pset: HW__5_161_2027_Final.pdf
+#   name: Homework 5
+#   due_date: 2/17/2027
+#   # file: 
+#   #   # - name: Stability and Nuclear Dynamics of the Bicoid Morphogen Gradient Gregor <i>et al.</i>, 2007
+#   #   #   path: Stability and Nuclear Dynamics of the Bicoid Morphogen Gradient.pdf
+#   #   - name: Liu <i>et al.</i>, 2013
+#   #     path: Liu2013.pdf
+#   #   - name: Drocoo <i>et al.</i>, 2012
+#   #     path: Drocco2012.pdf
+#   #   - name: Drocoo <i>et al.</i>, 2011
+#   #     path: Drocco2011.pdf
+#   #   - name: Abu-Arish <i>et al.</i>, 2010
+#   #     path: Abu-Arish2010.pdf
+#   #   - name: Gregor <i>et al.</i>, 2007
+#   #     path: Gregor2007.pdf
+#   #   - name: Driever & Nüsslein-Volhard, 1989
+#   #     path: Driever1989.pdf
+#   #   - name: Driever & Nüsslein-Volhard, 1988
+#   #     path: driever1988a.pdf
 
-- hwk:
-  pset: HW_6_161_2026.pdf
-  name: Homework 6
-  due_date: 2/27/2026
-  file: 
-    - name: Gene Regulation at the Single-Cell Level Rosenfeld <i>et al.</i>, 2005
-      path: Rosenfeld2005.pdf
-#   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
+# - hwk:
+#   # pset: HW_6_161_2027.pdf
+#   name: Homework 6
+#   due_date: 2/27/2027
+#   file: 
+#     - name: Gene Regulation at the Single-Cell Level Rosenfeld <i>et al.</i>, 2005
+#       path: Rosenfeld2005.pdf
+# #   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
     
-#   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
+# #   #solns: PBoC_Winter2022_HW1_Solutions_Final.pdf
 
-- hwk:
-  pset: HW_7_161_2026.pdf
-  name: Homework 7
-  due_date: 3/06/2026
+# - hwk:
+#   # pset: HW_7_161_2027.pdf
+#   name: Homework 7
+#   due_date: 3/06/2027
 
-- hwk:
-  pset: HW_8_161_2026.pdf
-  name: Homework 8
-  due_date: 3/11/2026 at 11:59 pm
+# - hwk:
+#   # pset: HW_8_161_2027.pdf
+#   name: Homework 8
+#   due_date: 3/11/2027 at 11:59 pm
