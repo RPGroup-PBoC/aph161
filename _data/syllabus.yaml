@@ -1,87 +1,91 @@
 - day:
-  date: Week of Jan. 05 (#1)
+  date: (1) Week of Jan 04.
   topics: 
-    - title: The wonder and mystery of Life
-      description: A feeling for the organism. What sets the scale of X? The cell as a bag of X! Teaching the order of magnitude thinking protocol. Reflection on what is life.
-  video:
-    - url: https://www.youtube.com/watch?v=ih1Zz0tyPNQ
-      title: "Night science (08:48)"
+    - title: Reflections on the living.
+      description: The mystery of the living. What is life? A Feeling for the Organism. What sets the scale of X? The cell as a bag of X. Cells as a bag of genes, cells as a bag of protein, cells as a bag of mRNA, cells as a bag of alleles, tissues as bags of cells.
+  # video:
+  #   - url: https://www.youtube.com/watch?v=ih1Zz0tyPNQ
+  #     title: "Night science (08:48)"
 
 - day:
-  date: Week of Jan. 12 (#2)
+  date: (2) Week of Jan 11.
   topics:
-    - title: Stuff(t) and dynamical systems. 
-      description: Unity of dynmical phenomena and Newton's gift. mRNA(t), ligand-receptor(t), enzyme/product(t). Rate equation protocol, chemical master equation protocol and putting space in the picture.
+    - title: Representation, Vectors and Weights.
+      description: On finding the right coordinates. Extending vectors beyond our conventional geometric ideas. Diffusing molecules - discrete/continuous, deterministic/stochastic. Animal herds - discrete agents/continuous fields. Allele frequencies as a vector. Theory of weights - Interpolation, Taylor series, Fourier Series, FEM, neural networks. The eigenworm.
 
 - day:
-  date: Week of Jan. 19 (#3)
+  date: (3) Week of Jan 18.
   topics:
-      - title: Biology's unique dynamics.
-        description: Phenomenology of exploratory dyamics; microtubule search, development of vasculature, the immune system and animal foraging. The mathematics of exploratory processes.
-  video:
-      - url: https://youtu.be/Ftn27OewCcw?si=phKc-4c_heUVCadq
-        title: "Phenomenology of exploratory dynamics"
-      - url: https://youtu.be/AZeGiiXDibs?si=upvVEe7CNpRjfeoV
-        title: "Chromosome segregation"
-      - url: https://youtu.be/TKEQsAVvK84?si=9TTqOLaKcP6gYYEC
-        title: "Geometric distributions"
+      - title: Theory of the Mean, Theory of the Histogram.
+        description: The experimental state of the art and what that demands of theory. Calculating the mean - examples including mRNA levels, cytoskeletal length. Calculating the whole histogram - master equations. Examples of theory of the histogram - mRNA distributions, Wright-Fisher model.
+  # video:
+  #     - url: https://youtu.be/Ftn27OewCcw?si=phKc-4c_heUVCadq
+  #       title: "Phenomenology of exploratory dynamics"
+  #     - url: https://youtu.be/AZeGiiXDibs?si=upvVEe7CNpRjfeoV
+  #       title: "Chromosome segregation"
+  #     - url: https://youtu.be/TKEQsAVvK84?si=9TTqOLaKcP6gYYEC
+  #       title: "Geometric distributions"
+- day:
+  date: (4) Week of Jan 25.
+  topics: 
+      - title: Coin Flips Meet the World of the Living.
+        description: Diffusion as biology's dynamical null model. The binomial distribution (and the great distributions more generally). Protein partitioning during cell division. Generative AI and coin flips. 
 
 - day:
-  date: Week of Jan. 26 (#4)
+  date: (5) Week of Feb 01.
   topics: 
-      - title: Null hypotheses
-        description: What they are, how to formulate them, examples, and how they have implications for dangerous prediction. The great probability distributions.
+      - title: Unusual biological dynamics - ubiquitous nature of turnover.
+        description: The turnover dynamics paradigm. Turnover of the macromolecules of the cell. Photoreceptor outer segments (and aside on vision, single photon detection, etc.). Red blood cell dynamics. Computing age distributions
+    
+- day:
+  date: (6) Week of Feb 08.
+  topics: 
+      - title: Unusual biological dynamics - the exploratory dynamics of biological processes
+        description: Function, purpose and all of that. The exploratory dynamics hypothesis. Mathematicizing exploratory dynamics. Chromosome segregation as a case study. Random walks revisited – resets.
+  #     - url: https://youtu.be/XzsdeLyZTEU?si=HScZ7-jAfkNoKypE
+  #       title: "Representations An Introduction"
+  #       description: One of the most profound ways in which mathematics allows us to describe the world around us is through different REPRESENTATIONS of objects, processes and concepts. This vignette provides a number of examples of such representations.
+  #     - url: https://youtu.be/hIAi3ezzkqA?si=_QtOanqzkvjzulw9
+  #       title: "Vectors An Introduction"
+  #       description: The notion of vector is much broader than the simple idea of position vector we first encounter in physics. This vignette describes various generalizations of the notion of vector.
+  #     - url: https://youtu.be/GcZDt_cY5nI?si=7XLSCmBx_CxK9zm2
+  #       title: "The “Right” Variables and the Awesome Power of Data Collapse"
+  #       description: This vignette describes the deep and important question of what degrees of freedom we should use in describing a given problem.  After illustrating this with several examples, we describe the notion of data collapse.
+  #     - url: https://youtu.be/0gsMZnRn7Mo?si=Dzu1-HIOPrGawVrj
+  #       title: "The “Right” Coordinates for the Harmonic Oscillators - Part 1"
+  #     - url: https://youtu.be/yNZmmW07PX4?si=LbgupKHyYJLPCP6S
+  #       title: "The “Right” Coordinates for the Harmonic Oscillators - Part 2"
+  #       description: This vignette describes the all-important notion of finding the right coordinates in the concrete situation of coupled mass-spring systems.  Though this sounds like it is far from biology, there are few examples that are more potent for showing the essence of ideas such as PCA.
+- day:
+  date: (7) Week of Feb 15.
+  topics: 
+      - title: Homeostasis and Control (Purpose).
+        description: The long history of biological control. Control of gene expression – dynamics of transcription revisited. Genetic switches.
+  # video:
+  #     - url: https://youtu.be/NpKpXUnk9E4
+  #       title: "The Cell as a Bag of X"
+  #       description: This vignette describes  the convenient and illuminating abstraction of pretending that cells are bags of genes or proteins or alleles.
+  #     - url: https://youtu.be/JVGjBILhB7s
+  #       title: "The Cell as a Bag of mRNA"
+  #       description: This vignette describes the modern tools of transcriptomics and then borrows from our earlier study of the coupled oscillators to illustrate how the covariance matrix helps us find natural coordinates and perform dimensional reduction.
+  #     - url: https://youtu.be/hXwQVMJNSdI
+  #       title: "Eigenworm"
+  #       description: This vignette uses all of our tools about vectors, representations and collective coordinates to examine a brilliant case study in the motion of the worm C. elegans.
 
 - day:
-  date: Week of Feb. 02 (#5)
+  date: (8) Week of Feb 22.
   topics: 
-      - title: The real secret of life.
-        description: The rules of spontaneous change - an ode to the laws of thermodynamics. Defiance. Biological batteries. Case studies in life needing energy. Forming gradients. Pumping sugar up a gradient. Fidelity in biological polymerization.
+     - title: The biology of errors.
+       description: Errors in the processes of the central dogma. Kinetic proofreading. The energetics of biological processes.
 
 - day:
-  date: Week of Feb. 09 (#6)
+  date: (9) Week of Mar 01.
   topics: 
-      - title: Weird vectors, big data, regression, thinking big about data, etc. 
-        description:  Jiggling and coupled vibrations (covariance matrices), shapes, transcriptomes, the Eigenworm as an example.
-  video:
-      - url: https://youtu.be/XzsdeLyZTEU?si=HScZ7-jAfkNoKypE
-        title: "Representations An Introduction"
-        description: One of the most profound ways in which mathematics allows us to describe the world around us is through different REPRESENTATIONS of objects, processes and concepts. This vignette provides a number of examples of such representations.
-      - url: https://youtu.be/hIAi3ezzkqA?si=_QtOanqzkvjzulw9
-        title: "Vectors An Introduction"
-        description: The notion of vector is much broader than the simple idea of position vector we first encounter in physics. This vignette describes various generalizations of the notion of vector.
-      - url: https://youtu.be/GcZDt_cY5nI?si=7XLSCmBx_CxK9zm2
-        title: "The “Right” Variables and the Awesome Power of Data Collapse"
-        description: This vignette describes the deep and important question of what degrees of freedom we should use in describing a given problem.  After illustrating this with several examples, we describe the notion of data collapse.
-      - url: https://youtu.be/0gsMZnRn7Mo?si=Dzu1-HIOPrGawVrj
-        title: "The “Right” Coordinates for the Harmonic Oscillators - Part 1"
-      - url: https://youtu.be/yNZmmW07PX4?si=LbgupKHyYJLPCP6S
-        title: "The “Right” Coordinates for the Harmonic Oscillators - Part 2"
-        description: This vignette describes the all-important notion of finding the right coordinates in the concrete situation of coupled mass-spring systems.  Though this sounds like it is far from biology, there are few examples that are more potent for showing the essence of ideas such as PCA.
-- day:
-  date: Week of Feb. 16 (#7)
-  topics: 
-      - title: Adapatation across scales; signaling and regulation
-        description: The rules of chemotaxis. Variations on the theme of gene regulation. Graph theory as a big piece of mathematics that is pervasive and powerful.
-  video:
-      - url: https://youtu.be/NpKpXUnk9E4
-        title: "The Cell as a Bag of X"
-        description: This vignette describes  the convenient and illuminating abstraction of pretending that cells are bags of genes or proteins or alleles.
-      - url: https://youtu.be/JVGjBILhB7s
-        title: "The Cell as a Bag of mRNA"
-        description: This vignette describes the modern tools of transcriptomics and then borrows from our earlier study of the coupled oscillators to illustrate how the covariance matrix helps us find natural coordinates and perform dimensional reduction.
-      - url: https://youtu.be/hXwQVMJNSdI
-        title: "Eigenworm"
-        description: This vignette uses all of our tools about vectors, representations and collective coordinates to examine a brilliant case study in the motion of the worm C. elegans.
+     - title: Adaptation.
+       description: Responding to a changing world. Adaptation in chemotaxis. Adaptation and the Bohr effect in hemoglobin. Adaptation in the visual system.
 
 - day:
-  date: Week of Feb. 23 (#8)
+  date: (10) Week of Mar 08.
   topics: 
-     - title: The science of engineering life. 
-       description: Reflections on engineering. Manipulating atoms, energy and information.
-
-- day:
-  date: Week of Mar. 02 (#9)
-  topics: 
-     - title: The dreamer's toolkit.
-       description: Why we are here. Summary of our adventure, the place of life in the universe, the place of biology in science, the place of curiosity and joy in our lives.
+     - title: What is life? What is intelligence? Where are we?
+       description: What is life? revisited. Animal intelligence. The great human experiment.
